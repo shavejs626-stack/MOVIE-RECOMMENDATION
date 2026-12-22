@@ -43,4 +43,4 @@ Recommender algorithms, ranking metrics, deployment.
 Tune hybrid weight on a validation set, add matrix factorization.
 
 ## Author
-YOUR NAME
+YOUR NAME  [SHAVEJ]
